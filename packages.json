@@ -13,5 +13,10 @@
     "package": "ggmira",
     "url": "https://github.com/Ecological-Complexity-Lab/ggmira",
     "branch": "*release"
+  },
+  {
+    "package": "infomap",
+    "url": "https://github.com/mapequation/infomap",
+    "subdir": "interfaces/R/infomap"
   }
 ]
