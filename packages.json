@@ -18,6 +18,7 @@
     "package": "infomap",
     "url": "https://github.com/mapequation/infomap",
     "subdir": "interfaces/R/infomap",
+    "branch": "*release",
     "noindex": true
   }
 ]
